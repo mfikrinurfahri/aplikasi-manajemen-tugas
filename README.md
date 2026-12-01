@@ -40,3 +40,21 @@ Contoh data untuk menambahkan tugas:
 Jalankan perintah:
 
 python run.py
+
+## Menjalankan Aplikasi Menggunakan Docker
+
+Membangun Docker Image:
+
+docker build -t aplikasi-manajemen-tugas .
+
+Menjalankan Container:
+
+docker run -d -p 5000:5000 --name todo-container aplikasi-manajemen-tugas
+
+Mengakses API:
+
+http://localhost:5000/api/tugas
+
+Memeriksa Container:
+
+docker ps
