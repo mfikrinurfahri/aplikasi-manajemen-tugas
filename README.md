@@ -18,6 +18,24 @@ yang digunakan untuk mengelola daftar tugas.
 - Mengubah status tugas
 - Menghapus tugas
 
+## Daftar Endpoint API
+
+| Method | Endpoint | Fungsi |
+|---|---|---|
+| GET | /api/tugas | Melihat semua tugas |
+| POST | /api/tugas | Menambahkan tugas |
+| PUT | /api/tugas/{id} | Mengubah status tugas |
+| DELETE | /api/tugas/{id} | Menghapus tugas |
+
+## Format Data JSON
+
+Contoh data untuk menambahkan tugas:
+
+{
+  "judul": "Belajar Python",
+  "deskripsi": "Mempelajari REST API"
+}
+
 ## Cara Menjalankan
 Jalankan perintah:
 
