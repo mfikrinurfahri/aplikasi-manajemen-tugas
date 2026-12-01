@@ -58,3 +58,15 @@ http://localhost:5000/api/tugas
 Memeriksa Container:
 
 docker ps
+
+## Penanganan Kesalahan API
+
+Aplikasi menyediakan validasi dan pesan kesalahan
+agar pengguna mengetahui penyebab kegagalan permintaan.
+
+| HTTP Status | Keterangan |
+|---|---|
+| 200 | Permintaan berhasil |
+| 201 | Data berhasil ditambahkan |
+| 400 | Data yang dikirim tidak valid |
+| 404 | Tugas tidak ditemukan |
